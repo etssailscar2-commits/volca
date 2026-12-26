@@ -1,0 +1,7 @@
+# Versions anciennes compatibles avec Python 3.8 32 bits / Windows 7
+ezdxf==1.1.4
+Shapely==1.8.5.post1
+numpy==1.24.4
+matplotlib==3.7.5
+Pillow==10.4.0
+pyinstaller==5.13.2

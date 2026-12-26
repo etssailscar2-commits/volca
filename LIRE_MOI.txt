@@ -1,0 +1,8 @@
+VOLCA CUT - Sources avec nesting en rangees alternees
+
+Sous Windows, extraire le ZIP puis lancer LANCER_VOLCA_CUT.bat.
+Le premier lancement cree un environnement Python et installe les dependances.
+Python et une connexion Internet sont necessaires au premier lancement.
+
+Le moteur contient triangle_nesting.py et contour_nesting_engine.py.
+Cette archive contient les sources. Aucun EXE n'est inclus.

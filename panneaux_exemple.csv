@@ -1,0 +1,9 @@
+id,name,width_mm,height_mm,quantity,material,priority
+P1,Fond chambre2,560,720,4,,0
+P2,Cote gauche,280,720,2,,0
+P3,Cote droit,280,720,2,,0
+P4,Etagere,540,260,6,,0
+P5,Porte,347,715,2,,0
+P6,Plinthe,560,90,2,,0
+P7,Tasseau,300,45,8,,0
+P8,Grand panneau test,1100,600,3,,0
